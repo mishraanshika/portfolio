@@ -95,7 +95,7 @@ function Home() {
         <div className="about-layout">
           <div className="about-photo-slot">
             <img
-              src="/profile.jpg"
+              src="https://media.licdn.com/dms/image/v2/D4D03AQFi_wVZM-2R-g/profile-displayphoto-shrink_400_400/B4DZTXiRskHAAg-/0/1738782876022?e=1779321600&v=beta&t=_c3qJ62pl33aKSGmx2Qkvo8qpnToyKht_pOIAt6XmaM"
               alt="Anshika Mishra profile"
               className="about-photo-image"
             />
